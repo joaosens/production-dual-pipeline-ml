@@ -1,0 +1,3271 @@
+{
+  "data": {
+    "items": [
+      {
+        "id": 42000,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T09:00:00+00:00",
+        "closesAt": "2026-01-01T09:05:00+00:00",
+        "resolvedAt": "2026-01-01T09:05:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420002,
+        "selections": [
+          {
+            "id": 420001,
+            "label": "Mais de 40",
+            "impliedProb": 0.4286
+          },
+          {
+            "id": 420002,
+            "label": "Menos de 40",
+            "impliedProb": 0.5714
+          }
+        ]
+      },
+      {
+        "id": 42001,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T09:05:00+00:00",
+        "closesAt": "2026-01-01T09:10:00+00:00",
+        "resolvedAt": "2026-01-01T09:10:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420011,
+        "selections": [
+          {
+            "id": 420011,
+            "label": "Mais de 47",
+            "impliedProb": 0.5571
+          },
+          {
+            "id": 420012,
+            "label": "Menos de 47",
+            "impliedProb": 0.4429
+          }
+        ]
+      },
+      {
+        "id": 42002,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T09:10:00+00:00",
+        "closesAt": "2026-01-01T09:15:00+00:00",
+        "resolvedAt": "2026-01-01T09:15:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420021,
+        "selections": [
+          {
+            "id": 420021,
+            "label": "Mais de 54",
+            "impliedProb": 0.6
+          },
+          {
+            "id": 420022,
+            "label": "Menos de 54",
+            "impliedProb": 0.4
+          }
+        ]
+      },
+      {
+        "id": 42003,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T09:15:00+00:00",
+        "closesAt": "2026-01-01T09:20:00+00:00",
+        "resolvedAt": "2026-01-01T09:20:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420032,
+        "selections": [
+          {
+            "id": 420031,
+            "label": "Mais de 61",
+            "impliedProb": 0.4429
+          },
+          {
+            "id": 420032,
+            "label": "Menos de 61",
+            "impliedProb": 0.5571
+          }
+        ]
+      },
+      {
+        "id": 42004,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T09:20:00+00:00",
+        "closesAt": "2026-01-01T09:25:00+00:00",
+        "resolvedAt": "2026-01-01T09:25:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420041,
+        "selections": [
+          {
+            "id": 420041,
+            "label": "Mais de 41",
+            "impliedProb": 0.5429
+          },
+          {
+            "id": 420042,
+            "label": "Menos de 41",
+            "impliedProb": 0.4571
+          }
+        ]
+      },
+      {
+        "id": 42005,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T09:25:00+00:00",
+        "closesAt": "2026-01-01T09:30:00+00:00",
+        "resolvedAt": "2026-01-01T09:30:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420051,
+        "selections": [
+          {
+            "id": 420051,
+            "label": "Mais de 48",
+            "impliedProb": 0.65
+          },
+          {
+            "id": 420052,
+            "label": "Menos de 48",
+            "impliedProb": 0.35
+          }
+        ]
+      },
+      {
+        "id": 42006,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T09:30:00+00:00",
+        "closesAt": "2026-01-01T09:35:00+00:00",
+        "resolvedAt": "2026-01-01T09:35:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420061,
+        "selections": [
+          {
+            "id": 420061,
+            "label": "Mais de 55",
+            "impliedProb": 0.5429
+          },
+          {
+            "id": 420062,
+            "label": "Menos de 55",
+            "impliedProb": 0.4571
+          }
+        ]
+      },
+      {
+        "id": 42007,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T09:35:00+00:00",
+        "closesAt": "2026-01-01T09:40:00+00:00",
+        "resolvedAt": "2026-01-01T09:40:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420072,
+        "selections": [
+          {
+            "id": 420071,
+            "label": "Mais de 62",
+            "impliedProb": 0.5
+          },
+          {
+            "id": 420072,
+            "label": "Menos de 62",
+            "impliedProb": 0.5
+          }
+        ]
+      },
+      {
+        "id": 42008,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T09:40:00+00:00",
+        "closesAt": "2026-01-01T09:45:00+00:00",
+        "resolvedAt": "2026-01-01T09:45:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420081,
+        "selections": [
+          {
+            "id": 420081,
+            "label": "Mais de 42",
+            "impliedProb": 0.5286
+          },
+          {
+            "id": 420082,
+            "label": "Menos de 42",
+            "impliedProb": 0.4714
+          }
+        ]
+      },
+      {
+        "id": 42009,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T09:45:00+00:00",
+        "closesAt": "2026-01-01T09:50:00+00:00",
+        "resolvedAt": "2026-01-01T09:50:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420091,
+        "selections": [
+          {
+            "id": 420091,
+            "label": "Mais de 49",
+            "impliedProb": 0.6143
+          },
+          {
+            "id": 420092,
+            "label": "Menos de 49",
+            "impliedProb": 0.3857
+          }
+        ]
+      },
+      {
+        "id": 42010,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T09:50:00+00:00",
+        "closesAt": "2026-01-01T09:55:00+00:00",
+        "resolvedAt": "2026-01-01T09:55:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420101,
+        "selections": [
+          {
+            "id": 420101,
+            "label": "Mais de 56",
+            "impliedProb": 0.6
+          },
+          {
+            "id": 420102,
+            "label": "Menos de 56",
+            "impliedProb": 0.4
+          }
+        ]
+      },
+      {
+        "id": 42011,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T09:55:00+00:00",
+        "closesAt": "2026-01-01T10:00:00+00:00",
+        "resolvedAt": "2026-01-01T10:00:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420112,
+        "selections": [
+          {
+            "id": 420111,
+            "label": "Mais de 63",
+            "impliedProb": 0.4143
+          },
+          {
+            "id": 420112,
+            "label": "Menos de 63",
+            "impliedProb": 0.5857
+          }
+        ]
+      },
+      {
+        "id": 42012,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T10:00:00+00:00",
+        "closesAt": "2026-01-01T10:05:00+00:00",
+        "resolvedAt": "2026-01-01T10:05:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420121,
+        "selections": [
+          {
+            "id": 420121,
+            "label": "Mais de 43",
+            "impliedProb": 0.6429
+          },
+          {
+            "id": 420122,
+            "label": "Menos de 43",
+            "impliedProb": 0.3571
+          }
+        ]
+      },
+      {
+        "id": 42013,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T10:05:00+00:00",
+        "closesAt": "2026-01-01T10:10:00+00:00",
+        "resolvedAt": "2026-01-01T10:10:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420131,
+        "selections": [
+          {
+            "id": 420131,
+            "label": "Mais de 50",
+            "impliedProb": 0.5571
+          },
+          {
+            "id": 420132,
+            "label": "Menos de 50",
+            "impliedProb": 0.4429
+          }
+        ]
+      },
+      {
+        "id": 42014,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T10:10:00+00:00",
+        "closesAt": "2026-01-01T10:15:00+00:00",
+        "resolvedAt": "2026-01-01T10:15:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420141,
+        "selections": [
+          {
+            "id": 420141,
+            "label": "Mais de 57",
+            "impliedProb": 0.5286
+          },
+          {
+            "id": 420142,
+            "label": "Menos de 57",
+            "impliedProb": 0.4714
+          }
+        ]
+      },
+      {
+        "id": 42015,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T10:15:00+00:00",
+        "closesAt": "2026-01-01T10:20:00+00:00",
+        "resolvedAt": "2026-01-01T10:20:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420152,
+        "selections": [
+          {
+            "id": 420151,
+            "label": "Mais de 64",
+            "impliedProb": 0.4857
+          },
+          {
+            "id": 420152,
+            "label": "Menos de 64",
+            "impliedProb": 0.5143
+          }
+        ]
+      },
+      {
+        "id": 42016,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T10:20:00+00:00",
+        "closesAt": "2026-01-01T10:25:00+00:00",
+        "resolvedAt": "2026-01-01T10:25:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420161,
+        "selections": [
+          {
+            "id": 420161,
+            "label": "Mais de 44",
+            "impliedProb": 0.5571
+          },
+          {
+            "id": 420162,
+            "label": "Menos de 44",
+            "impliedProb": 0.4429
+          }
+        ]
+      },
+      {
+        "id": 42017,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T10:25:00+00:00",
+        "closesAt": "2026-01-01T10:30:00+00:00",
+        "resolvedAt": "2026-01-01T10:30:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420171,
+        "selections": [
+          {
+            "id": 420171,
+            "label": "Mais de 51",
+            "impliedProb": 0.5714
+          },
+          {
+            "id": 420172,
+            "label": "Menos de 51",
+            "impliedProb": 0.4286
+          }
+        ]
+      },
+      {
+        "id": 42018,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T10:30:00+00:00",
+        "closesAt": "2026-01-01T10:35:00+00:00",
+        "resolvedAt": "2026-01-01T10:35:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420181,
+        "selections": [
+          {
+            "id": 420181,
+            "label": "Mais de 58",
+            "impliedProb": 0.5286
+          },
+          {
+            "id": 420182,
+            "label": "Menos de 58",
+            "impliedProb": 0.4714
+          }
+        ]
+      },
+      {
+        "id": 42019,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T10:35:00+00:00",
+        "closesAt": "2026-01-01T10:40:00+00:00",
+        "resolvedAt": "2026-01-01T10:40:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420192,
+        "selections": [
+          {
+            "id": 420191,
+            "label": "Mais de 65",
+            "impliedProb": 0.3571
+          },
+          {
+            "id": 420192,
+            "label": "Menos de 65",
+            "impliedProb": 0.6429
+          }
+        ]
+      },
+      {
+        "id": 42020,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T10:40:00+00:00",
+        "closesAt": "2026-01-01T10:45:00+00:00",
+        "resolvedAt": "2026-01-01T10:45:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420201,
+        "selections": [
+          {
+            "id": 420201,
+            "label": "Mais de 45",
+            "impliedProb": 0.6429
+          },
+          {
+            "id": 420202,
+            "label": "Menos de 45",
+            "impliedProb": 0.3571
+          }
+        ]
+      },
+      {
+        "id": 42021,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T10:45:00+00:00",
+        "closesAt": "2026-01-01T10:50:00+00:00",
+        "resolvedAt": "2026-01-01T10:50:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420212,
+        "selections": [
+          {
+            "id": 420211,
+            "label": "Mais de 52",
+            "impliedProb": 0.5
+          },
+          {
+            "id": 420212,
+            "label": "Menos de 52",
+            "impliedProb": 0.5
+          }
+        ]
+      },
+      {
+        "id": 42022,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T10:50:00+00:00",
+        "closesAt": "2026-01-01T10:55:00+00:00",
+        "resolvedAt": "2026-01-01T10:55:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420222,
+        "selections": [
+          {
+            "id": 420221,
+            "label": "Mais de 59",
+            "impliedProb": 0.4429
+          },
+          {
+            "id": 420222,
+            "label": "Menos de 59",
+            "impliedProb": 0.5571
+          }
+        ]
+      },
+      {
+        "id": 42023,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T10:55:00+00:00",
+        "closesAt": "2026-01-01T11:00:00+00:00",
+        "resolvedAt": "2026-01-01T11:00:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420232,
+        "selections": [
+          {
+            "id": 420231,
+            "label": "Mais de 66",
+            "impliedProb": 0.4429
+          },
+          {
+            "id": 420232,
+            "label": "Menos de 66",
+            "impliedProb": 0.5571
+          }
+        ]
+      },
+      {
+        "id": 42024,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T11:00:00+00:00",
+        "closesAt": "2026-01-01T11:05:00+00:00",
+        "resolvedAt": "2026-01-01T11:05:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420241,
+        "selections": [
+          {
+            "id": 420241,
+            "label": "Mais de 40",
+            "impliedProb": 0.5857
+          },
+          {
+            "id": 420242,
+            "label": "Menos de 40",
+            "impliedProb": 0.4143
+          }
+        ]
+      },
+      {
+        "id": 42025,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T11:05:00+00:00",
+        "closesAt": "2026-01-01T11:10:00+00:00",
+        "resolvedAt": "2026-01-01T11:10:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420251,
+        "selections": [
+          {
+            "id": 420251,
+            "label": "Mais de 47",
+            "impliedProb": 0.5571
+          },
+          {
+            "id": 420252,
+            "label": "Menos de 47",
+            "impliedProb": 0.4429
+          }
+        ]
+      },
+      {
+        "id": 42026,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T11:10:00+00:00",
+        "closesAt": "2026-01-01T11:15:00+00:00",
+        "resolvedAt": "2026-01-01T11:15:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420262,
+        "selections": [
+          {
+            "id": 420261,
+            "label": "Mais de 54",
+            "impliedProb": 0.3857
+          },
+          {
+            "id": 420262,
+            "label": "Menos de 54",
+            "impliedProb": 0.6143
+          }
+        ]
+      },
+      {
+        "id": 42027,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T11:15:00+00:00",
+        "closesAt": "2026-01-01T11:20:00+00:00",
+        "resolvedAt": "2026-01-01T11:20:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420272,
+        "selections": [
+          {
+            "id": 420271,
+            "label": "Mais de 61",
+            "impliedProb": 0.4
+          },
+          {
+            "id": 420272,
+            "label": "Menos de 61",
+            "impliedProb": 0.6
+          }
+        ]
+      },
+      {
+        "id": 42028,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T11:20:00+00:00",
+        "closesAt": "2026-01-01T11:25:00+00:00",
+        "resolvedAt": "2026-01-01T11:25:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420281,
+        "selections": [
+          {
+            "id": 420281,
+            "label": "Mais de 41",
+            "impliedProb": 0.65
+          },
+          {
+            "id": 420282,
+            "label": "Menos de 41",
+            "impliedProb": 0.35
+          }
+        ]
+      },
+      {
+        "id": 42029,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T11:25:00+00:00",
+        "closesAt": "2026-01-01T11:30:00+00:00",
+        "resolvedAt": "2026-01-01T11:30:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420292,
+        "selections": [
+          {
+            "id": 420291,
+            "label": "Mais de 48",
+            "impliedProb": 0.4857
+          },
+          {
+            "id": 420292,
+            "label": "Menos de 48",
+            "impliedProb": 0.5143
+          }
+        ]
+      },
+      {
+        "id": 42030,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T11:30:00+00:00",
+        "closesAt": "2026-01-01T11:35:00+00:00",
+        "resolvedAt": "2026-01-01T11:35:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420302,
+        "selections": [
+          {
+            "id": 420301,
+            "label": "Mais de 55",
+            "impliedProb": 0.4429
+          },
+          {
+            "id": 420302,
+            "label": "Menos de 55",
+            "impliedProb": 0.5571
+          }
+        ]
+      },
+      {
+        "id": 42031,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T11:35:00+00:00",
+        "closesAt": "2026-01-01T11:40:00+00:00",
+        "resolvedAt": "2026-01-01T11:40:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420312,
+        "selections": [
+          {
+            "id": 420311,
+            "label": "Mais de 62",
+            "impliedProb": 0.5
+          },
+          {
+            "id": 420312,
+            "label": "Menos de 62",
+            "impliedProb": 0.5
+          }
+        ]
+      },
+      {
+        "id": 42032,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T11:40:00+00:00",
+        "closesAt": "2026-01-01T11:45:00+00:00",
+        "resolvedAt": "2026-01-01T11:45:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420321,
+        "selections": [
+          {
+            "id": 420321,
+            "label": "Mais de 42",
+            "impliedProb": 0.5286
+          },
+          {
+            "id": 420322,
+            "label": "Menos de 42",
+            "impliedProb": 0.4714
+          }
+        ]
+      },
+      {
+        "id": 42033,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T11:45:00+00:00",
+        "closesAt": "2026-01-01T11:50:00+00:00",
+        "resolvedAt": "2026-01-01T11:50:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420332,
+        "selections": [
+          {
+            "id": 420331,
+            "label": "Mais de 49",
+            "impliedProb": 0.4714
+          },
+          {
+            "id": 420332,
+            "label": "Menos de 49",
+            "impliedProb": 0.5286
+          }
+        ]
+      },
+      {
+        "id": 42034,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T11:50:00+00:00",
+        "closesAt": "2026-01-01T11:55:00+00:00",
+        "resolvedAt": "2026-01-01T11:55:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420342,
+        "selections": [
+          {
+            "id": 420341,
+            "label": "Mais de 56",
+            "impliedProb": 0.35
+          },
+          {
+            "id": 420342,
+            "label": "Menos de 56",
+            "impliedProb": 0.65
+          }
+        ]
+      },
+      {
+        "id": 42035,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T11:55:00+00:00",
+        "closesAt": "2026-01-01T12:00:00+00:00",
+        "resolvedAt": "2026-01-01T12:00:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420352,
+        "selections": [
+          {
+            "id": 420351,
+            "label": "Mais de 63",
+            "impliedProb": 0.4286
+          },
+          {
+            "id": 420352,
+            "label": "Menos de 63",
+            "impliedProb": 0.5714
+          }
+        ]
+      },
+      {
+        "id": 42036,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T12:00:00+00:00",
+        "closesAt": "2026-01-01T12:05:00+00:00",
+        "resolvedAt": "2026-01-01T12:05:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420362,
+        "selections": [
+          {
+            "id": 420361,
+            "label": "Mais de 43",
+            "impliedProb": 0.4571
+          },
+          {
+            "id": 420362,
+            "label": "Menos de 43",
+            "impliedProb": 0.5429
+          }
+        ]
+      },
+      {
+        "id": 42037,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T12:05:00+00:00",
+        "closesAt": "2026-01-01T12:10:00+00:00",
+        "resolvedAt": "2026-01-01T12:10:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420372,
+        "selections": [
+          {
+            "id": 420371,
+            "label": "Mais de 50",
+            "impliedProb": 0.4143
+          },
+          {
+            "id": 420372,
+            "label": "Menos de 50",
+            "impliedProb": 0.5857
+          }
+        ]
+      },
+      {
+        "id": 42038,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T12:10:00+00:00",
+        "closesAt": "2026-01-01T12:15:00+00:00",
+        "resolvedAt": "2026-01-01T12:15:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420382,
+        "selections": [
+          {
+            "id": 420381,
+            "label": "Mais de 57",
+            "impliedProb": 0.4286
+          },
+          {
+            "id": 420382,
+            "label": "Menos de 57",
+            "impliedProb": 0.5714
+          }
+        ]
+      },
+      {
+        "id": 42039,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T12:15:00+00:00",
+        "closesAt": "2026-01-01T12:20:00+00:00",
+        "resolvedAt": "2026-01-01T12:20:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420392,
+        "selections": [
+          {
+            "id": 420391,
+            "label": "Mais de 64",
+            "impliedProb": 0.4143
+          },
+          {
+            "id": 420392,
+            "label": "Menos de 64",
+            "impliedProb": 0.5857
+          }
+        ]
+      },
+      {
+        "id": 42040,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T12:20:00+00:00",
+        "closesAt": "2026-01-01T12:25:00+00:00",
+        "resolvedAt": "2026-01-01T12:25:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420401,
+        "selections": [
+          {
+            "id": 420401,
+            "label": "Mais de 44",
+            "impliedProb": 0.5143
+          },
+          {
+            "id": 420402,
+            "label": "Menos de 44",
+            "impliedProb": 0.4857
+          }
+        ]
+      },
+      {
+        "id": 42041,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T12:25:00+00:00",
+        "closesAt": "2026-01-01T12:30:00+00:00",
+        "resolvedAt": "2026-01-01T12:30:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420412,
+        "selections": [
+          {
+            "id": 420411,
+            "label": "Mais de 51",
+            "impliedProb": 0.4714
+          },
+          {
+            "id": 420412,
+            "label": "Menos de 51",
+            "impliedProb": 0.5286
+          }
+        ]
+      },
+      {
+        "id": 42042,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T12:30:00+00:00",
+        "closesAt": "2026-01-01T12:35:00+00:00",
+        "resolvedAt": "2026-01-01T12:35:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420422,
+        "selections": [
+          {
+            "id": 420421,
+            "label": "Mais de 58",
+            "impliedProb": 0.4
+          },
+          {
+            "id": 420422,
+            "label": "Menos de 58",
+            "impliedProb": 0.6
+          }
+        ]
+      },
+      {
+        "id": 42043,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T12:35:00+00:00",
+        "closesAt": "2026-01-01T12:40:00+00:00",
+        "resolvedAt": "2026-01-01T12:40:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420431,
+        "selections": [
+          {
+            "id": 420431,
+            "label": "Mais de 65",
+            "impliedProb": 0.5286
+          },
+          {
+            "id": 420432,
+            "label": "Menos de 65",
+            "impliedProb": 0.4714
+          }
+        ]
+      },
+      {
+        "id": 42044,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T12:40:00+00:00",
+        "closesAt": "2026-01-01T12:45:00+00:00",
+        "resolvedAt": "2026-01-01T12:45:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420442,
+        "selections": [
+          {
+            "id": 420441,
+            "label": "Mais de 45",
+            "impliedProb": 0.4286
+          },
+          {
+            "id": 420442,
+            "label": "Menos de 45",
+            "impliedProb": 0.5714
+          }
+        ]
+      },
+      {
+        "id": 42045,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T12:45:00+00:00",
+        "closesAt": "2026-01-01T12:50:00+00:00",
+        "resolvedAt": "2026-01-01T12:50:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420452,
+        "selections": [
+          {
+            "id": 420451,
+            "label": "Mais de 52",
+            "impliedProb": 0.4286
+          },
+          {
+            "id": 420452,
+            "label": "Menos de 52",
+            "impliedProb": 0.5714
+          }
+        ]
+      },
+      {
+        "id": 42046,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T12:50:00+00:00",
+        "closesAt": "2026-01-01T12:55:00+00:00",
+        "resolvedAt": "2026-01-01T12:55:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420461,
+        "selections": [
+          {
+            "id": 420461,
+            "label": "Mais de 59",
+            "impliedProb": 0.5143
+          },
+          {
+            "id": 420462,
+            "label": "Menos de 59",
+            "impliedProb": 0.4857
+          }
+        ]
+      },
+      {
+        "id": 42047,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T12:55:00+00:00",
+        "closesAt": "2026-01-01T13:00:00+00:00",
+        "resolvedAt": "2026-01-01T13:00:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420471,
+        "selections": [
+          {
+            "id": 420471,
+            "label": "Mais de 66",
+            "impliedProb": 0.5286
+          },
+          {
+            "id": 420472,
+            "label": "Menos de 66",
+            "impliedProb": 0.4714
+          }
+        ]
+      },
+      {
+        "id": 42048,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T13:00:00+00:00",
+        "closesAt": "2026-01-01T13:05:00+00:00",
+        "resolvedAt": "2026-01-01T13:05:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420482,
+        "selections": [
+          {
+            "id": 420481,
+            "label": "Mais de 40",
+            "impliedProb": 0.4429
+          },
+          {
+            "id": 420482,
+            "label": "Menos de 40",
+            "impliedProb": 0.5571
+          }
+        ]
+      },
+      {
+        "id": 42049,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T13:05:00+00:00",
+        "closesAt": "2026-01-01T13:10:00+00:00",
+        "resolvedAt": "2026-01-01T13:10:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420492,
+        "selections": [
+          {
+            "id": 420491,
+            "label": "Mais de 47",
+            "impliedProb": 0.35
+          },
+          {
+            "id": 420492,
+            "label": "Menos de 47",
+            "impliedProb": 0.65
+          }
+        ]
+      },
+      {
+        "id": 42050,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T13:10:00+00:00",
+        "closesAt": "2026-01-01T13:15:00+00:00",
+        "resolvedAt": "2026-01-01T13:15:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420502,
+        "selections": [
+          {
+            "id": 420501,
+            "label": "Mais de 54",
+            "impliedProb": 0.4429
+          },
+          {
+            "id": 420502,
+            "label": "Menos de 54",
+            "impliedProb": 0.5571
+          }
+        ]
+      },
+      {
+        "id": 42051,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T13:15:00+00:00",
+        "closesAt": "2026-01-01T13:20:00+00:00",
+        "resolvedAt": "2026-01-01T13:20:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420511,
+        "selections": [
+          {
+            "id": 420511,
+            "label": "Mais de 61",
+            "impliedProb": 0.5857
+          },
+          {
+            "id": 420512,
+            "label": "Menos de 61",
+            "impliedProb": 0.4143
+          }
+        ]
+      },
+      {
+        "id": 42052,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T13:20:00+00:00",
+        "closesAt": "2026-01-01T13:25:00+00:00",
+        "resolvedAt": "2026-01-01T13:25:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420522,
+        "selections": [
+          {
+            "id": 420521,
+            "label": "Mais de 41",
+            "impliedProb": 0.3714
+          },
+          {
+            "id": 420522,
+            "label": "Menos de 41",
+            "impliedProb": 0.6286
+          }
+        ]
+      },
+      {
+        "id": 42053,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T13:25:00+00:00",
+        "closesAt": "2026-01-01T13:30:00+00:00",
+        "resolvedAt": "2026-01-01T13:30:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420532,
+        "selections": [
+          {
+            "id": 420531,
+            "label": "Mais de 48",
+            "impliedProb": 0.4286
+          },
+          {
+            "id": 420532,
+            "label": "Menos de 48",
+            "impliedProb": 0.5714
+          }
+        ]
+      },
+      {
+        "id": 42054,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T13:30:00+00:00",
+        "closesAt": "2026-01-01T13:35:00+00:00",
+        "resolvedAt": "2026-01-01T13:35:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420541,
+        "selections": [
+          {
+            "id": 420541,
+            "label": "Mais de 55",
+            "impliedProb": 0.5571
+          },
+          {
+            "id": 420542,
+            "label": "Menos de 55",
+            "impliedProb": 0.4429
+          }
+        ]
+      },
+      {
+        "id": 42055,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T13:35:00+00:00",
+        "closesAt": "2026-01-01T13:40:00+00:00",
+        "resolvedAt": "2026-01-01T13:40:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420551,
+        "selections": [
+          {
+            "id": 420551,
+            "label": "Mais de 62",
+            "impliedProb": 0.5571
+          },
+          {
+            "id": 420552,
+            "label": "Menos de 62",
+            "impliedProb": 0.4429
+          }
+        ]
+      },
+      {
+        "id": 42056,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T13:40:00+00:00",
+        "closesAt": "2026-01-01T13:45:00+00:00",
+        "resolvedAt": "2026-01-01T13:45:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420562,
+        "selections": [
+          {
+            "id": 420561,
+            "label": "Mais de 42",
+            "impliedProb": 0.4571
+          },
+          {
+            "id": 420562,
+            "label": "Menos de 42",
+            "impliedProb": 0.5429
+          }
+        ]
+      },
+      {
+        "id": 42057,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T13:45:00+00:00",
+        "closesAt": "2026-01-01T13:50:00+00:00",
+        "resolvedAt": "2026-01-01T13:50:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420572,
+        "selections": [
+          {
+            "id": 420571,
+            "label": "Mais de 49",
+            "impliedProb": 0.4143
+          },
+          {
+            "id": 420572,
+            "label": "Menos de 49",
+            "impliedProb": 0.5857
+          }
+        ]
+      },
+      {
+        "id": 42058,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T13:50:00+00:00",
+        "closesAt": "2026-01-01T13:55:00+00:00",
+        "resolvedAt": "2026-01-01T13:55:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420581,
+        "selections": [
+          {
+            "id": 420581,
+            "label": "Mais de 56",
+            "impliedProb": 0.5571
+          },
+          {
+            "id": 420582,
+            "label": "Menos de 56",
+            "impliedProb": 0.4429
+          }
+        ]
+      },
+      {
+        "id": 42059,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T13:55:00+00:00",
+        "closesAt": "2026-01-01T14:00:00+00:00",
+        "resolvedAt": "2026-01-01T14:00:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420591,
+        "selections": [
+          {
+            "id": 420591,
+            "label": "Mais de 63",
+            "impliedProb": 0.65
+          },
+          {
+            "id": 420592,
+            "label": "Menos de 63",
+            "impliedProb": 0.35
+          }
+        ]
+      },
+      {
+        "id": 42060,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T14:00:00+00:00",
+        "closesAt": "2026-01-01T14:05:00+00:00",
+        "resolvedAt": "2026-01-01T14:05:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420602,
+        "selections": [
+          {
+            "id": 420601,
+            "label": "Mais de 43",
+            "impliedProb": 0.4143
+          },
+          {
+            "id": 420602,
+            "label": "Menos de 43",
+            "impliedProb": 0.5857
+          }
+        ]
+      },
+      {
+        "id": 42061,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T14:05:00+00:00",
+        "closesAt": "2026-01-01T14:10:00+00:00",
+        "resolvedAt": "2026-01-01T14:10:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420611,
+        "selections": [
+          {
+            "id": 420611,
+            "label": "Mais de 50",
+            "impliedProb": 0.5286
+          },
+          {
+            "id": 420612,
+            "label": "Menos de 50",
+            "impliedProb": 0.4714
+          }
+        ]
+      },
+      {
+        "id": 42062,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T14:10:00+00:00",
+        "closesAt": "2026-01-01T14:15:00+00:00",
+        "resolvedAt": "2026-01-01T14:15:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420621,
+        "selections": [
+          {
+            "id": 420621,
+            "label": "Mais de 57",
+            "impliedProb": 0.5429
+          },
+          {
+            "id": 420622,
+            "label": "Menos de 57",
+            "impliedProb": 0.4571
+          }
+        ]
+      },
+      {
+        "id": 42063,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T14:15:00+00:00",
+        "closesAt": "2026-01-01T14:20:00+00:00",
+        "resolvedAt": "2026-01-01T14:20:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420631,
+        "selections": [
+          {
+            "id": 420631,
+            "label": "Mais de 64",
+            "impliedProb": 0.6143
+          },
+          {
+            "id": 420632,
+            "label": "Menos de 64",
+            "impliedProb": 0.3857
+          }
+        ]
+      },
+      {
+        "id": 42064,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T14:20:00+00:00",
+        "closesAt": "2026-01-01T14:25:00+00:00",
+        "resolvedAt": "2026-01-01T14:25:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420642,
+        "selections": [
+          {
+            "id": 420641,
+            "label": "Mais de 44",
+            "impliedProb": 0.4571
+          },
+          {
+            "id": 420642,
+            "label": "Menos de 44",
+            "impliedProb": 0.5429
+          }
+        ]
+      },
+      {
+        "id": 42065,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T14:25:00+00:00",
+        "closesAt": "2026-01-01T14:30:00+00:00",
+        "resolvedAt": "2026-01-01T14:30:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420652,
+        "selections": [
+          {
+            "id": 420651,
+            "label": "Mais de 51",
+            "impliedProb": 0.4571
+          },
+          {
+            "id": 420652,
+            "label": "Menos de 51",
+            "impliedProb": 0.5429
+          }
+        ]
+      },
+      {
+        "id": 42066,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T14:30:00+00:00",
+        "closesAt": "2026-01-01T14:35:00+00:00",
+        "resolvedAt": "2026-01-01T14:35:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420661,
+        "selections": [
+          {
+            "id": 420661,
+            "label": "Mais de 58",
+            "impliedProb": 0.5857
+          },
+          {
+            "id": 420662,
+            "label": "Menos de 58",
+            "impliedProb": 0.4143
+          }
+        ]
+      },
+      {
+        "id": 42067,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T14:35:00+00:00",
+        "closesAt": "2026-01-01T14:40:00+00:00",
+        "resolvedAt": "2026-01-01T14:40:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420671,
+        "selections": [
+          {
+            "id": 420671,
+            "label": "Mais de 65",
+            "impliedProb": 0.6286
+          },
+          {
+            "id": 420672,
+            "label": "Menos de 65",
+            "impliedProb": 0.3714
+          }
+        ]
+      },
+      {
+        "id": 42068,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T14:40:00+00:00",
+        "closesAt": "2026-01-01T14:45:00+00:00",
+        "resolvedAt": "2026-01-01T14:45:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420682,
+        "selections": [
+          {
+            "id": 420681,
+            "label": "Mais de 45",
+            "impliedProb": 0.4429
+          },
+          {
+            "id": 420682,
+            "label": "Menos de 45",
+            "impliedProb": 0.5571
+          }
+        ]
+      },
+      {
+        "id": 42069,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T14:45:00+00:00",
+        "closesAt": "2026-01-01T14:50:00+00:00",
+        "resolvedAt": "2026-01-01T14:50:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420691,
+        "selections": [
+          {
+            "id": 420691,
+            "label": "Mais de 52",
+            "impliedProb": 0.5857
+          },
+          {
+            "id": 420692,
+            "label": "Menos de 52",
+            "impliedProb": 0.4143
+          }
+        ]
+      },
+      {
+        "id": 42070,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T14:50:00+00:00",
+        "closesAt": "2026-01-01T14:55:00+00:00",
+        "resolvedAt": "2026-01-01T14:55:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420701,
+        "selections": [
+          {
+            "id": 420701,
+            "label": "Mais de 59",
+            "impliedProb": 0.5571
+          },
+          {
+            "id": 420702,
+            "label": "Menos de 59",
+            "impliedProb": 0.4429
+          }
+        ]
+      },
+      {
+        "id": 42071,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T14:55:00+00:00",
+        "closesAt": "2026-01-01T15:00:00+00:00",
+        "resolvedAt": "2026-01-01T15:00:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420711,
+        "selections": [
+          {
+            "id": 420711,
+            "label": "Mais de 66",
+            "impliedProb": 0.5714
+          },
+          {
+            "id": 420712,
+            "label": "Menos de 66",
+            "impliedProb": 0.4286
+          }
+        ]
+      },
+      {
+        "id": 42072,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T15:00:00+00:00",
+        "closesAt": "2026-01-01T15:05:00+00:00",
+        "resolvedAt": "2026-01-01T15:05:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420722,
+        "selections": [
+          {
+            "id": 420721,
+            "label": "Mais de 40",
+            "impliedProb": 0.4286
+          },
+          {
+            "id": 420722,
+            "label": "Menos de 40",
+            "impliedProb": 0.5714
+          }
+        ]
+      },
+      {
+        "id": 42073,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T15:05:00+00:00",
+        "closesAt": "2026-01-01T15:10:00+00:00",
+        "resolvedAt": "2026-01-01T15:10:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420731,
+        "selections": [
+          {
+            "id": 420731,
+            "label": "Mais de 47",
+            "impliedProb": 0.5714
+          },
+          {
+            "id": 420732,
+            "label": "Menos de 47",
+            "impliedProb": 0.4286
+          }
+        ]
+      },
+      {
+        "id": 42074,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T15:10:00+00:00",
+        "closesAt": "2026-01-01T15:15:00+00:00",
+        "resolvedAt": "2026-01-01T15:15:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420741,
+        "selections": [
+          {
+            "id": 420741,
+            "label": "Mais de 54",
+            "impliedProb": 0.6429
+          },
+          {
+            "id": 420742,
+            "label": "Menos de 54",
+            "impliedProb": 0.3571
+          }
+        ]
+      },
+      {
+        "id": 42075,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T15:15:00+00:00",
+        "closesAt": "2026-01-01T15:20:00+00:00",
+        "resolvedAt": "2026-01-01T15:20:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420752,
+        "selections": [
+          {
+            "id": 420751,
+            "label": "Mais de 61",
+            "impliedProb": 0.5
+          },
+          {
+            "id": 420752,
+            "label": "Menos de 61",
+            "impliedProb": 0.5
+          }
+        ]
+      },
+      {
+        "id": 42076,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T15:20:00+00:00",
+        "closesAt": "2026-01-01T15:25:00+00:00",
+        "resolvedAt": "2026-01-01T15:25:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420761,
+        "selections": [
+          {
+            "id": 420761,
+            "label": "Mais de 41",
+            "impliedProb": 0.5429
+          },
+          {
+            "id": 420762,
+            "label": "Menos de 41",
+            "impliedProb": 0.4571
+          }
+        ]
+      },
+      {
+        "id": 42077,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T15:25:00+00:00",
+        "closesAt": "2026-01-01T15:30:00+00:00",
+        "resolvedAt": "2026-01-01T15:30:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420771,
+        "selections": [
+          {
+            "id": 420771,
+            "label": "Mais de 48",
+            "impliedProb": 0.65
+          },
+          {
+            "id": 420772,
+            "label": "Menos de 48",
+            "impliedProb": 0.35
+          }
+        ]
+      },
+      {
+        "id": 42078,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T15:30:00+00:00",
+        "closesAt": "2026-01-01T15:35:00+00:00",
+        "resolvedAt": "2026-01-01T15:35:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420781,
+        "selections": [
+          {
+            "id": 420781,
+            "label": "Mais de 55",
+            "impliedProb": 0.5857
+          },
+          {
+            "id": 420782,
+            "label": "Menos de 55",
+            "impliedProb": 0.4143
+          }
+        ]
+      },
+      {
+        "id": 42079,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T15:35:00+00:00",
+        "closesAt": "2026-01-01T15:40:00+00:00",
+        "resolvedAt": "2026-01-01T15:40:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420791,
+        "selections": [
+          {
+            "id": 420791,
+            "label": "Mais de 62",
+            "impliedProb": 0.5571
+          },
+          {
+            "id": 420792,
+            "label": "Menos de 62",
+            "impliedProb": 0.4429
+          }
+        ]
+      },
+      {
+        "id": 42080,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T15:40:00+00:00",
+        "closesAt": "2026-01-01T15:45:00+00:00",
+        "resolvedAt": "2026-01-01T15:45:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420802,
+        "selections": [
+          {
+            "id": 420801,
+            "label": "Mais de 42",
+            "impliedProb": 0.4857
+          },
+          {
+            "id": 420802,
+            "label": "Menos de 42",
+            "impliedProb": 0.5143
+          }
+        ]
+      },
+      {
+        "id": 42081,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T15:45:00+00:00",
+        "closesAt": "2026-01-01T15:50:00+00:00",
+        "resolvedAt": "2026-01-01T15:50:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420811,
+        "selections": [
+          {
+            "id": 420811,
+            "label": "Mais de 49",
+            "impliedProb": 0.5857
+          },
+          {
+            "id": 420812,
+            "label": "Menos de 49",
+            "impliedProb": 0.4143
+          }
+        ]
+      },
+      {
+        "id": 42082,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T15:50:00+00:00",
+        "closesAt": "2026-01-01T15:55:00+00:00",
+        "resolvedAt": "2026-01-01T15:55:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420821,
+        "selections": [
+          {
+            "id": 420821,
+            "label": "Mais de 56",
+            "impliedProb": 0.6
+          },
+          {
+            "id": 420822,
+            "label": "Menos de 56",
+            "impliedProb": 0.4
+          }
+        ]
+      },
+      {
+        "id": 42083,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T15:55:00+00:00",
+        "closesAt": "2026-01-01T16:00:00+00:00",
+        "resolvedAt": "2026-01-01T16:00:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420832,
+        "selections": [
+          {
+            "id": 420831,
+            "label": "Mais de 63",
+            "impliedProb": 0.4143
+          },
+          {
+            "id": 420832,
+            "label": "Menos de 63",
+            "impliedProb": 0.5857
+          }
+        ]
+      },
+      {
+        "id": 42084,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T16:00:00+00:00",
+        "closesAt": "2026-01-01T16:05:00+00:00",
+        "resolvedAt": "2026-01-01T16:05:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420841,
+        "selections": [
+          {
+            "id": 420841,
+            "label": "Mais de 43",
+            "impliedProb": 0.6
+          },
+          {
+            "id": 420842,
+            "label": "Menos de 43",
+            "impliedProb": 0.4
+          }
+        ]
+      },
+      {
+        "id": 42085,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T16:05:00+00:00",
+        "closesAt": "2026-01-01T16:10:00+00:00",
+        "resolvedAt": "2026-01-01T16:10:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420851,
+        "selections": [
+          {
+            "id": 420851,
+            "label": "Mais de 50",
+            "impliedProb": 0.5429
+          },
+          {
+            "id": 420852,
+            "label": "Menos de 50",
+            "impliedProb": 0.4571
+          }
+        ]
+      },
+      {
+        "id": 42086,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T16:10:00+00:00",
+        "closesAt": "2026-01-01T16:15:00+00:00",
+        "resolvedAt": "2026-01-01T16:15:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420861,
+        "selections": [
+          {
+            "id": 420861,
+            "label": "Mais de 57",
+            "impliedProb": 0.5286
+          },
+          {
+            "id": 420862,
+            "label": "Menos de 57",
+            "impliedProb": 0.4714
+          }
+        ]
+      },
+      {
+        "id": 42087,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T16:15:00+00:00",
+        "closesAt": "2026-01-01T16:20:00+00:00",
+        "resolvedAt": "2026-01-01T16:20:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420872,
+        "selections": [
+          {
+            "id": 420871,
+            "label": "Mais de 64",
+            "impliedProb": 0.4714
+          },
+          {
+            "id": 420872,
+            "label": "Menos de 64",
+            "impliedProb": 0.5286
+          }
+        ]
+      },
+      {
+        "id": 42088,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T16:20:00+00:00",
+        "closesAt": "2026-01-01T16:25:00+00:00",
+        "resolvedAt": "2026-01-01T16:25:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420881,
+        "selections": [
+          {
+            "id": 420881,
+            "label": "Mais de 44",
+            "impliedProb": 0.5714
+          },
+          {
+            "id": 420882,
+            "label": "Menos de 44",
+            "impliedProb": 0.4286
+          }
+        ]
+      },
+      {
+        "id": 42089,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T16:25:00+00:00",
+        "closesAt": "2026-01-01T16:30:00+00:00",
+        "resolvedAt": "2026-01-01T16:30:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420891,
+        "selections": [
+          {
+            "id": 420891,
+            "label": "Mais de 51",
+            "impliedProb": 0.6143
+          },
+          {
+            "id": 420892,
+            "label": "Menos de 51",
+            "impliedProb": 0.3857
+          }
+        ]
+      },
+      {
+        "id": 42090,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T16:30:00+00:00",
+        "closesAt": "2026-01-01T16:35:00+00:00",
+        "resolvedAt": "2026-01-01T16:35:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420901,
+        "selections": [
+          {
+            "id": 420901,
+            "label": "Mais de 58",
+            "impliedProb": 0.5857
+          },
+          {
+            "id": 420902,
+            "label": "Menos de 58",
+            "impliedProb": 0.4143
+          }
+        ]
+      },
+      {
+        "id": 42091,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T16:35:00+00:00",
+        "closesAt": "2026-01-01T16:40:00+00:00",
+        "resolvedAt": "2026-01-01T16:40:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420912,
+        "selections": [
+          {
+            "id": 420911,
+            "label": "Mais de 65",
+            "impliedProb": 0.4
+          },
+          {
+            "id": 420912,
+            "label": "Menos de 65",
+            "impliedProb": 0.6
+          }
+        ]
+      },
+      {
+        "id": 42092,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T16:40:00+00:00",
+        "closesAt": "2026-01-01T16:45:00+00:00",
+        "resolvedAt": "2026-01-01T16:45:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420921,
+        "selections": [
+          {
+            "id": 420921,
+            "label": "Mais de 45",
+            "impliedProb": 0.65
+          },
+          {
+            "id": 420922,
+            "label": "Menos de 45",
+            "impliedProb": 0.35
+          }
+        ]
+      },
+      {
+        "id": 42093,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T16:45:00+00:00",
+        "closesAt": "2026-01-01T16:50:00+00:00",
+        "resolvedAt": "2026-01-01T16:50:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420931,
+        "selections": [
+          {
+            "id": 420931,
+            "label": "Mais de 52",
+            "impliedProb": 0.5571
+          },
+          {
+            "id": 420932,
+            "label": "Menos de 52",
+            "impliedProb": 0.4429
+          }
+        ]
+      },
+      {
+        "id": 42094,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T16:50:00+00:00",
+        "closesAt": "2026-01-01T16:55:00+00:00",
+        "resolvedAt": "2026-01-01T16:55:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420942,
+        "selections": [
+          {
+            "id": 420941,
+            "label": "Mais de 59",
+            "impliedProb": 0.5
+          },
+          {
+            "id": 420942,
+            "label": "Menos de 59",
+            "impliedProb": 0.5
+          }
+        ]
+      },
+      {
+        "id": 42095,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T16:55:00+00:00",
+        "closesAt": "2026-01-01T17:00:00+00:00",
+        "resolvedAt": "2026-01-01T17:00:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420952,
+        "selections": [
+          {
+            "id": 420951,
+            "label": "Mais de 66",
+            "impliedProb": 0.4714
+          },
+          {
+            "id": 420952,
+            "label": "Menos de 66",
+            "impliedProb": 0.5286
+          }
+        ]
+      },
+      {
+        "id": 42096,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T17:00:00+00:00",
+        "closesAt": "2026-01-01T17:05:00+00:00",
+        "resolvedAt": "2026-01-01T17:05:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 420961,
+        "selections": [
+          {
+            "id": 420961,
+            "label": "Mais de 40",
+            "impliedProb": 0.5714
+          },
+          {
+            "id": 420962,
+            "label": "Menos de 40",
+            "impliedProb": 0.4286
+          }
+        ]
+      },
+      {
+        "id": 42097,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T17:05:00+00:00",
+        "closesAt": "2026-01-01T17:10:00+00:00",
+        "resolvedAt": "2026-01-01T17:10:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 420971,
+        "selections": [
+          {
+            "id": 420971,
+            "label": "Mais de 47",
+            "impliedProb": 0.5571
+          },
+          {
+            "id": 420972,
+            "label": "Menos de 47",
+            "impliedProb": 0.4429
+          }
+        ]
+      },
+      {
+        "id": 42098,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T17:10:00+00:00",
+        "closesAt": "2026-01-01T17:15:00+00:00",
+        "resolvedAt": "2026-01-01T17:15:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 420982,
+        "selections": [
+          {
+            "id": 420981,
+            "label": "Mais de 54",
+            "impliedProb": 0.3714
+          },
+          {
+            "id": 420982,
+            "label": "Menos de 54",
+            "impliedProb": 0.6286
+          }
+        ]
+      },
+      {
+        "id": 42099,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T17:15:00+00:00",
+        "closesAt": "2026-01-01T17:20:00+00:00",
+        "resolvedAt": "2026-01-01T17:20:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 420992,
+        "selections": [
+          {
+            "id": 420991,
+            "label": "Mais de 61",
+            "impliedProb": 0.3714
+          },
+          {
+            "id": 420992,
+            "label": "Menos de 61",
+            "impliedProb": 0.6286
+          }
+        ]
+      },
+      {
+        "id": 42100,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T17:20:00+00:00",
+        "closesAt": "2026-01-01T17:25:00+00:00",
+        "resolvedAt": "2026-01-01T17:25:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 421001,
+        "selections": [
+          {
+            "id": 421001,
+            "label": "Mais de 41",
+            "impliedProb": 0.6429
+          },
+          {
+            "id": 421002,
+            "label": "Menos de 41",
+            "impliedProb": 0.3571
+          }
+        ]
+      },
+      {
+        "id": 42101,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T17:25:00+00:00",
+        "closesAt": "2026-01-01T17:30:00+00:00",
+        "resolvedAt": "2026-01-01T17:30:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 421012,
+        "selections": [
+          {
+            "id": 421011,
+            "label": "Mais de 48",
+            "impliedProb": 0.4857
+          },
+          {
+            "id": 421012,
+            "label": "Menos de 48",
+            "impliedProb": 0.5143
+          }
+        ]
+      },
+      {
+        "id": 42102,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T17:30:00+00:00",
+        "closesAt": "2026-01-01T17:35:00+00:00",
+        "resolvedAt": "2026-01-01T17:35:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 421022,
+        "selections": [
+          {
+            "id": 421021,
+            "label": "Mais de 55",
+            "impliedProb": 0.4286
+          },
+          {
+            "id": 421022,
+            "label": "Menos de 55",
+            "impliedProb": 0.5714
+          }
+        ]
+      },
+      {
+        "id": 42103,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T17:35:00+00:00",
+        "closesAt": "2026-01-01T17:40:00+00:00",
+        "resolvedAt": "2026-01-01T17:40:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 421032,
+        "selections": [
+          {
+            "id": 421031,
+            "label": "Mais de 62",
+            "impliedProb": 0.4571
+          },
+          {
+            "id": 421032,
+            "label": "Menos de 62",
+            "impliedProb": 0.5429
+          }
+        ]
+      },
+      {
+        "id": 42104,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T17:40:00+00:00",
+        "closesAt": "2026-01-01T17:45:00+00:00",
+        "resolvedAt": "2026-01-01T17:45:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 421041,
+        "selections": [
+          {
+            "id": 421041,
+            "label": "Mais de 42",
+            "impliedProb": 0.5857
+          },
+          {
+            "id": 421042,
+            "label": "Menos de 42",
+            "impliedProb": 0.4143
+          }
+        ]
+      },
+      {
+        "id": 42105,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T17:45:00+00:00",
+        "closesAt": "2026-01-01T17:50:00+00:00",
+        "resolvedAt": "2026-01-01T17:50:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 421051,
+        "selections": [
+          {
+            "id": 421051,
+            "label": "Mais de 49",
+            "impliedProb": 0.5286
+          },
+          {
+            "id": 421052,
+            "label": "Menos de 49",
+            "impliedProb": 0.4714
+          }
+        ]
+      },
+      {
+        "id": 42106,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T17:50:00+00:00",
+        "closesAt": "2026-01-01T17:55:00+00:00",
+        "resolvedAt": "2026-01-01T17:55:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 421062,
+        "selections": [
+          {
+            "id": 421061,
+            "label": "Mais de 56",
+            "impliedProb": 0.3714
+          },
+          {
+            "id": 421062,
+            "label": "Menos de 56",
+            "impliedProb": 0.6286
+          }
+        ]
+      },
+      {
+        "id": 42107,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T17:55:00+00:00",
+        "closesAt": "2026-01-01T18:00:00+00:00",
+        "resolvedAt": "2026-01-01T18:00:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 421072,
+        "selections": [
+          {
+            "id": 421071,
+            "label": "Mais de 63",
+            "impliedProb": 0.4429
+          },
+          {
+            "id": 421072,
+            "label": "Menos de 63",
+            "impliedProb": 0.5571
+          }
+        ]
+      },
+      {
+        "id": 42108,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T18:00:00+00:00",
+        "closesAt": "2026-01-01T18:05:00+00:00",
+        "resolvedAt": "2026-01-01T18:05:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 421081,
+        "selections": [
+          {
+            "id": 421081,
+            "label": "Mais de 43",
+            "impliedProb": 0.5143
+          },
+          {
+            "id": 421082,
+            "label": "Menos de 43",
+            "impliedProb": 0.4857
+          }
+        ]
+      },
+      {
+        "id": 42109,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T18:05:00+00:00",
+        "closesAt": "2026-01-01T18:10:00+00:00",
+        "resolvedAt": "2026-01-01T18:10:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 421092,
+        "selections": [
+          {
+            "id": 421091,
+            "label": "Mais de 50",
+            "impliedProb": 0.4571
+          },
+          {
+            "id": 421092,
+            "label": "Menos de 50",
+            "impliedProb": 0.5429
+          }
+        ]
+      },
+      {
+        "id": 42110,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T18:10:00+00:00",
+        "closesAt": "2026-01-01T18:15:00+00:00",
+        "resolvedAt": "2026-01-01T18:15:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 421102,
+        "selections": [
+          {
+            "id": 421101,
+            "label": "Mais de 57",
+            "impliedProb": 0.4571
+          },
+          {
+            "id": 421102,
+            "label": "Menos de 57",
+            "impliedProb": 0.5429
+          }
+        ]
+      },
+      {
+        "id": 42111,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T18:15:00+00:00",
+        "closesAt": "2026-01-01T18:20:00+00:00",
+        "resolvedAt": "2026-01-01T18:20:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 421112,
+        "selections": [
+          {
+            "id": 421111,
+            "label": "Mais de 64",
+            "impliedProb": 0.4143
+          },
+          {
+            "id": 421112,
+            "label": "Menos de 64",
+            "impliedProb": 0.5857
+          }
+        ]
+      },
+      {
+        "id": 42112,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T18:20:00+00:00",
+        "closesAt": "2026-01-01T18:25:00+00:00",
+        "resolvedAt": "2026-01-01T18:25:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 421121,
+        "selections": [
+          {
+            "id": 421121,
+            "label": "Mais de 44",
+            "impliedProb": 0.5143
+          },
+          {
+            "id": 421122,
+            "label": "Menos de 44",
+            "impliedProb": 0.4857
+          }
+        ]
+      },
+      {
+        "id": 42113,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T18:25:00+00:00",
+        "closesAt": "2026-01-01T18:30:00+00:00",
+        "resolvedAt": "2026-01-01T18:30:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 421132,
+        "selections": [
+          {
+            "id": 421131,
+            "label": "Mais de 51",
+            "impliedProb": 0.4571
+          },
+          {
+            "id": 421132,
+            "label": "Menos de 51",
+            "impliedProb": 0.5429
+          }
+        ]
+      },
+      {
+        "id": 42114,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T18:30:00+00:00",
+        "closesAt": "2026-01-01T18:35:00+00:00",
+        "resolvedAt": "2026-01-01T18:35:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 421142,
+        "selections": [
+          {
+            "id": 421141,
+            "label": "Mais de 58",
+            "impliedProb": 0.3571
+          },
+          {
+            "id": 421142,
+            "label": "Menos de 58",
+            "impliedProb": 0.6429
+          }
+        ]
+      },
+      {
+        "id": 42115,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T18:35:00+00:00",
+        "closesAt": "2026-01-01T18:40:00+00:00",
+        "resolvedAt": "2026-01-01T18:40:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 421152,
+        "selections": [
+          {
+            "id": 421151,
+            "label": "Mais de 65",
+            "impliedProb": 0.4714
+          },
+          {
+            "id": 421152,
+            "label": "Menos de 65",
+            "impliedProb": 0.5286
+          }
+        ]
+      },
+      {
+        "id": 42116,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T18:40:00+00:00",
+        "closesAt": "2026-01-01T18:45:00+00:00",
+        "resolvedAt": "2026-01-01T18:45:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 421162,
+        "selections": [
+          {
+            "id": 421161,
+            "label": "Mais de 45",
+            "impliedProb": 0.4286
+          },
+          {
+            "id": 421162,
+            "label": "Menos de 45",
+            "impliedProb": 0.5714
+          }
+        ]
+      },
+      {
+        "id": 42117,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T18:45:00+00:00",
+        "closesAt": "2026-01-01T18:50:00+00:00",
+        "resolvedAt": "2026-01-01T18:50:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 421172,
+        "selections": [
+          {
+            "id": 421171,
+            "label": "Mais de 52",
+            "impliedProb": 0.4
+          },
+          {
+            "id": 421172,
+            "label": "Menos de 52",
+            "impliedProb": 0.6
+          }
+        ]
+      },
+      {
+        "id": 42118,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T18:50:00+00:00",
+        "closesAt": "2026-01-01T18:55:00+00:00",
+        "resolvedAt": "2026-01-01T18:55:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 421182,
+        "selections": [
+          {
+            "id": 421181,
+            "label": "Mais de 59",
+            "impliedProb": 0.4714
+          },
+          {
+            "id": 421182,
+            "label": "Menos de 59",
+            "impliedProb": 0.5286
+          }
+        ]
+      },
+      {
+        "id": 42119,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T18:55:00+00:00",
+        "closesAt": "2026-01-01T19:00:00+00:00",
+        "resolvedAt": "2026-01-01T19:00:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 421192,
+        "selections": [
+          {
+            "id": 421191,
+            "label": "Mais de 66",
+            "impliedProb": 0.4714
+          },
+          {
+            "id": 421192,
+            "label": "Menos de 66",
+            "impliedProb": 0.5286
+          }
+        ]
+      },
+      {
+        "id": 42120,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T19:00:00+00:00",
+        "closesAt": "2026-01-01T19:05:00+00:00",
+        "resolvedAt": "2026-01-01T19:05:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 421202,
+        "selections": [
+          {
+            "id": 421201,
+            "label": "Mais de 40",
+            "impliedProb": 0.4857
+          },
+          {
+            "id": 421202,
+            "label": "Menos de 40",
+            "impliedProb": 0.5143
+          }
+        ]
+      },
+      {
+        "id": 42121,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T19:05:00+00:00",
+        "closesAt": "2026-01-01T19:10:00+00:00",
+        "resolvedAt": "2026-01-01T19:10:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 421212,
+        "selections": [
+          {
+            "id": 421211,
+            "label": "Mais de 47",
+            "impliedProb": 0.3571
+          },
+          {
+            "id": 421212,
+            "label": "Menos de 47",
+            "impliedProb": 0.6429
+          }
+        ]
+      },
+      {
+        "id": 42122,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T19:10:00+00:00",
+        "closesAt": "2026-01-01T19:15:00+00:00",
+        "resolvedAt": "2026-01-01T19:15:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 421222,
+        "selections": [
+          {
+            "id": 421221,
+            "label": "Mais de 54",
+            "impliedProb": 0.4429
+          },
+          {
+            "id": 421222,
+            "label": "Menos de 54",
+            "impliedProb": 0.5571
+          }
+        ]
+      },
+      {
+        "id": 42123,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T19:15:00+00:00",
+        "closesAt": "2026-01-01T19:20:00+00:00",
+        "resolvedAt": "2026-01-01T19:20:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 421231,
+        "selections": [
+          {
+            "id": 421231,
+            "label": "Mais de 61",
+            "impliedProb": 0.5857
+          },
+          {
+            "id": 421232,
+            "label": "Menos de 61",
+            "impliedProb": 0.4143
+          }
+        ]
+      },
+      {
+        "id": 42124,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T19:20:00+00:00",
+        "closesAt": "2026-01-01T19:25:00+00:00",
+        "resolvedAt": "2026-01-01T19:25:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 421242,
+        "selections": [
+          {
+            "id": 421241,
+            "label": "Mais de 41",
+            "impliedProb": 0.4143
+          },
+          {
+            "id": 421242,
+            "label": "Menos de 41",
+            "impliedProb": 0.5857
+          }
+        ]
+      },
+      {
+        "id": 42125,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T19:25:00+00:00",
+        "closesAt": "2026-01-01T19:30:00+00:00",
+        "resolvedAt": "2026-01-01T19:30:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 421252,
+        "selections": [
+          {
+            "id": 421251,
+            "label": "Mais de 48",
+            "impliedProb": 0.4429
+          },
+          {
+            "id": 421252,
+            "label": "Menos de 48",
+            "impliedProb": 0.5571
+          }
+        ]
+      },
+      {
+        "id": 42126,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T19:30:00+00:00",
+        "closesAt": "2026-01-01T19:35:00+00:00",
+        "resolvedAt": "2026-01-01T19:35:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 421261,
+        "selections": [
+          {
+            "id": 421261,
+            "label": "Mais de 55",
+            "impliedProb": 0.5571
+          },
+          {
+            "id": 421262,
+            "label": "Menos de 55",
+            "impliedProb": 0.4429
+          }
+        ]
+      },
+      {
+        "id": 42127,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T19:35:00+00:00",
+        "closesAt": "2026-01-01T19:40:00+00:00",
+        "resolvedAt": "2026-01-01T19:40:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 421271,
+        "selections": [
+          {
+            "id": 421271,
+            "label": "Mais de 62",
+            "impliedProb": 0.5714
+          },
+          {
+            "id": 421272,
+            "label": "Menos de 62",
+            "impliedProb": 0.4286
+          }
+        ]
+      },
+      {
+        "id": 42128,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T19:40:00+00:00",
+        "closesAt": "2026-01-01T19:45:00+00:00",
+        "resolvedAt": "2026-01-01T19:45:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 421282,
+        "selections": [
+          {
+            "id": 421281,
+            "label": "Mais de 42",
+            "impliedProb": 0.4286
+          },
+          {
+            "id": 421282,
+            "label": "Menos de 42",
+            "impliedProb": 0.5714
+          }
+        ]
+      },
+      {
+        "id": 42129,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T19:45:00+00:00",
+        "closesAt": "2026-01-01T19:50:00+00:00",
+        "resolvedAt": "2026-01-01T19:50:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 421292,
+        "selections": [
+          {
+            "id": 421291,
+            "label": "Mais de 49",
+            "impliedProb": 0.3714
+          },
+          {
+            "id": 421292,
+            "label": "Menos de 49",
+            "impliedProb": 0.6286
+          }
+        ]
+      },
+      {
+        "id": 42130,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T19:50:00+00:00",
+        "closesAt": "2026-01-01T19:55:00+00:00",
+        "resolvedAt": "2026-01-01T19:55:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 421302,
+        "selections": [
+          {
+            "id": 421301,
+            "label": "Mais de 56",
+            "impliedProb": 0.5
+          },
+          {
+            "id": 421302,
+            "label": "Menos de 56",
+            "impliedProb": 0.5
+          }
+        ]
+      },
+      {
+        "id": 42131,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T19:55:00+00:00",
+        "closesAt": "2026-01-01T20:00:00+00:00",
+        "resolvedAt": "2026-01-01T20:00:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 421311,
+        "selections": [
+          {
+            "id": 421311,
+            "label": "Mais de 63",
+            "impliedProb": 0.6143
+          },
+          {
+            "id": 421312,
+            "label": "Menos de 63",
+            "impliedProb": 0.3857
+          }
+        ]
+      },
+      {
+        "id": 42132,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T20:00:00+00:00",
+        "closesAt": "2026-01-01T20:05:00+00:00",
+        "resolvedAt": "2026-01-01T20:05:00+00:00",
+        "description": "Mercado sintetico para rodovia dos imigrantes",
+        "metadata": {
+          "highway": "rodovia dos imigrantes"
+        },
+        "resultSelectionId": 421322,
+        "selections": [
+          {
+            "id": 421321,
+            "label": "Mais de 43",
+            "impliedProb": 0.3857
+          },
+          {
+            "id": 421322,
+            "label": "Menos de 43",
+            "impliedProb": 0.6143
+          }
+        ]
+      },
+      {
+        "id": 42133,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T20:05:00+00:00",
+        "closesAt": "2026-01-01T20:10:00+00:00",
+        "resolvedAt": "2026-01-01T20:10:00+00:00",
+        "description": "Mercado sintetico para rodovia anchieta",
+        "metadata": {
+          "highway": "rodovia anchieta"
+        },
+        "resultSelectionId": 421332,
+        "selections": [
+          {
+            "id": 421331,
+            "label": "Mais de 50",
+            "impliedProb": 0.4714
+          },
+          {
+            "id": 421332,
+            "label": "Menos de 50",
+            "impliedProb": 0.5286
+          }
+        ]
+      },
+      {
+        "id": 42134,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T20:10:00+00:00",
+        "closesAt": "2026-01-01T20:15:00+00:00",
+        "resolvedAt": "2026-01-01T20:15:00+00:00",
+        "description": "Mercado sintetico para rodovia dos bandeirantes",
+        "metadata": {
+          "highway": "rodovia dos bandeirantes"
+        },
+        "resultSelectionId": 421342,
+        "selections": [
+          {
+            "id": 421341,
+            "label": "Mais de 57",
+            "impliedProb": 0.4857
+          },
+          {
+            "id": 421342,
+            "label": "Menos de 57",
+            "impliedProb": 0.5143
+          }
+        ]
+      },
+      {
+        "id": 42135,
+        "title": "Rodovia (5 minutos): quantos carros?",
+        "opensAt": "2026-01-01T20:15:00+00:00",
+        "closesAt": "2026-01-01T20:20:00+00:00",
+        "resolvedAt": "2026-01-01T20:20:00+00:00",
+        "description": "Mercado sintetico para doutor manoel hyppolito rego caraguatatuba_126",
+        "metadata": {
+          "highway": "doutor manoel hyppolito rego caraguatatuba_126"
+        },
+        "resultSelectionId": 421351,
+        "selections": [
+          {
+            "id": 421351,
+            "label": "Mais de 64",
+            "impliedProb": 0.5857
+          },
+          {
+            "id": 421352,
+            "label": "Menos de 64",
+            "impliedProb": 0.4143
+          }
+        ]
+      }
+    ],
+    "totalItems": 136
+  }
+}

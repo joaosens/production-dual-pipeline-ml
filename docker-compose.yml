@@ -1,0 +1,17 @@
+version: "3.9"
+
+services: 
+  selenium:
+    build: .
+    container_name: selenium_pipeline
+    command: python selenium_pipeline/main.py
+    ports: 
+      - "8001:8000"
+
+  api:
+    build: . 
+    container_name: api_pipeline
+    command: python api_pipeline/main.py
+    ports: 
+      - "8002:8000"
+

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+
+selenium_pipeline/outputs/*.pkl
+selenium_pipeline/outputs/*.json
+selenium_pipeline/outputs/*.csv
+api_pipeline/outputs/*.pkl
+api_pipeline/outputs/*.json
+api_pipeline/outputs/*.csv
