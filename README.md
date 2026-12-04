@@ -1,146 +1,80 @@
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-d71f00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
 # ML Vehicle Forecasting Pipelines
 
-A machine learning project for highway vehicle counting forecasts, organized as a unified portfolio repository. This project compares two distinct data ingestion strategies while maintaining a consistent and offline-executable modeling pipeline.
+## Overview
+This repository demonstrates a production‑ready machine‑learning solution that forecasts vehicle counts on highways. Two independent ingestion strategies are provided:
+* **Selenium pipeline** – mimics a web‑scraping workflow.
+* **API pipeline** – mimics a REST‑API data source.
+Both pipelines converge on a shared preprocessing, feature engineering and model training stack, delivering comparable predictions while keeping the modeling layer identical and fully reproducible offline.
 
-- `selenium_pipeline`: Simulates a workflow originally based on Selenium-based web scraping.
-- `api_pipeline`: Simulates a workflow originally based on REST API integration.
+## Tech Stack
+- **Language**: Python 3.11
+- **Data handling**: pandas, NumPy
+- **Modeling**: scikit‑learn (GradientBoostingClassifier, CalibratedClassifierCV)
+- **Persistence**: pickle for model artefacts, SQLAlchemy for optional DB writes
+- **Containerisation**: Docker & Docker‑Compose
+- **Utilities**: unidecode, regex, pathlib, logging
 
-The primary objective of this repository is to demonstrate software engineering applied to ML: modularization, secure sample data, standardized interfaces, separation of concerns between ingestion and modeling, and local reproducibility.
-
-## Key Features
-
-- Two independent pipelines sharing a common public interface: `run_pipeline()`.
-- Versionable synthetic data located in `data/`.
-- Zero external calls during execution (no real-world dependencies).
-- No credentials, `.env` files, actual Selenium drivers, browsers, or live APIs required.
-- Standardized outputs in CSV/JSON formats.
-- Centralized configuration via `shared/config.py`.
-
-## Repository Structure
-
-```text
-ml-project/
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── data/
-│   ├── synthetic_selenium_markets.csv
-│   ├── synthetic_api_markets.json
-│   └── README.md
-├── selenium_pipeline/
-│   ├── src/
-│   │   ├── camera_identity.py
-│   │   ├── mock_scraper.py
-│   │   └── pipeline/
-│   │       ├── feature_pipeline.py
-│   │       └── model_pipeline.py
-│   ├── outputs/
-│   └── main.py
-├── api_pipeline/
-│   ├── src/
-│   │   ├── boilerplate.py
-│   │   ├── features_models.py
-│   │   └── mock_api.py
-│   ├── outputs/
-│   └── main.py
-├── shared/
-│   ├── config.py
-│   ├── preprocessing.py
-│   └── utils.py
-└── demo/
-    ├── generate_synthetic_data.py
-    └── run_example.py
+## Architecture & Key Components
 ```
-
-# Ingestion Approaches
-
-## Selenium Pipeline
-
-Represents a scraping-based workflow. In production, this typically relies on browsers, element selectors, dynamic HTML, and page stability. For portfolio and security purposes, the external layer has been replaced by MockSeleniumScraper, which processes data/synthetic_selenium_markets.csv. The pipeline preserves the historical feature engineering per highway and the classifier training with decision thresholds.
-
-## API Pipeline
-
-Represents an API-based integration workflow. In production, this typically depends on authentication, pagination, market status, and JSON payloads. To facilitate offline execution, the external layer has been replaced by mock_api.py, which consumes data/synthetic_api_markets.json in a format mimicking an actual API response. The pipeline preserves temporal, probabilistic, and historical feature construction, followed by training, backtesting, and decision generation.
-
-# ML Pipeline Workflow
-Both flows adhere to a unified architectural standard:
-
-Mocked offline ingestion.
-Schema standardization.
-Historical feature engineering.
-Training with `GradientBoostingClassifier`.
-Metric calculation.
-Export of models, metrics, and prediction samples.
-
-Outputs follow a common schema:
-`pipeline, source, event_id, highway, line, target_over, prob_over, prob_under, decision`
-
-# Execution
-Initialize your virtual environment:
-
-```bash
-python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+project_root/
+├─ api_pipeline/
+│   ├─ main.py            # orchestrates API workflow
+│   └─ src/
+│       ├─ mock_api.py    # loads synthetic API payload
+│       └─ features_models.py  # feature list, training, thresholds
+├─ selenium_pipeline/
+│   ├─ main.py            # orchestrates Selenium workflow
+│   └─ src/
+│       ├─ mock_scraper.py   # loads synthetic CSV
+│       ├─ camera_identity.py # highway name cleaning & km extraction
+│       └─ pipeline/
+│           ├─ feature_pipeline.py  # engineering, validation, diagnostics
+│           └─ model_pipeline.py    # train, calibrate, save predictor
+├─ shared/
+│   ├─ config.py          # paths, constants, ensure dirs
+│   ├─ preprocessing.py   # standardize inputs for both pipelines
+│   └─ utils.py           # JSON helpers, metric compacting
+├─ demo/
+│   ├─ generate_synthetic_data.py  # creates CSV & JSON mock data
+│   └─ run_example.py    # executes both pipelines and prints results
+└─ docker-compose.yml    # two services exposing each pipeline on separate ports
 ```
+* **Data Ingestion** – each pipeline reads from a deterministic synthetic source (CSV for Selenium, JSON for API). The `shared.preprocessing` module normalises columns so downstream code sees a unified schema.
+* **Feature Engineering** – Selenium uses `feature_pipeline.py` to create lag, rolling, gap and statistical features; API relies on a predefined `FEATURE_COLUMNS` list derived from historic market attributes.
+* **Model Training** – Both pipelines train a `GradientBoostingClassifier`. The Selenium pipeline also calibrates probabilities with `CalibratedClassifierCV`. Model artefacts are persisted under `outputs/`.
+* **Prediction & Output** – After training, each pipeline produces a tail slice of predictions, enriches with probabilities, decision logic and writes a JSON file via `shared.utils.write_json`.
+* **Dockerisation** – `docker-compose.yml` builds a single image (project root) and runs each pipeline in its own container, exposing a simple HTTP port (currently unused but ready for future API extension).
 
-To regenerate synthetic data:
-```bash
-python demo/generate_synthetic_data.py
-```
+## Quick Setup
+1. **Clone & enter repository**
+   ```bash
+   git clone https://github.com/yourorg/production-dual-pipeline-ml.git
+   cd production-dual-pipeline-ml
+   ```
+2. **Install dependencies** (Python 3.11+ recommended)
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. **Generate synthetic data** (optional – the repo ships ready‑to‑use files)
+   ```bash
+   python demo/generate_synthetic_data.py
+   ```
+4. **Run the example locally**
+   ```bash
+   python demo/run_example.py
+   ```
+   The script prints a combined JSON payload with predictions from both pipelines.
+5. **Run with Docker Compose**
+   ```bash
+   docker compose up --build
+   ```
+   Access the containers on ports `8001` (Selenium) and `8002` (API) – they execute their respective `main.py` on start.
 
-To execute both pipelines:
-```bash
-python demo/run_example.py
-```
+## Extending the Project
+* Replace the mock data loaders with real Selenium scrapers or API clients.
+* Plug a persistent PostgreSQL instance and enable the `load_data` / `validate_data` functions in `api_pipeline/src/boilerplate.py`.
+* Swap the Gradient Boosting model for any scikit‑learn compatible estimator.
+* Add CI/CD pipelines that build the Docker image, run unit tests and publish the model artefacts.
 
-Individual execution is also supported:
-
-```bash
-python selenium_pipeline/main.py
-python api_pipeline/main.py
-```
-
-# Outputs
-
-Each pipeline generates the following files in its respective `outputs/` directory:
-
-`standardized_input.csv`: Standardized input data.
-`predictions_sample.csv`: Prediction samples with a common schema.
-`metrics.json`: Primary training/backtest metrics.
-`*.pkl`: Locally trained model.
-
-# Comparison of Approaches
-
-```text
-| Criterion | Selenium | API |
-| :--- | :--- | :--- |
-| **Source** | Web page/Rendering | Structured payload |
-| **Robustness** | Sensitive to visual changes | Stable (given API contract) |
-| **Operational Complexity** | Browsers, drivers, waits, selectors | Auth, pagination, rate limits |
-| **Latency** | Generally higher | Generally lower |
-| **Data Quality** | May require additional parsing | Typically structured |
-| **Implementation** | Mock CSV offline | Mock JSON offline |
-```
-
-# Tech Stack
-
-Python
-PostgreSQL
-pandas
-NumPy
-scikit-learn
-selenium
-SQLAlchemy (retained for legacy compatibility)
-
-# Security Notice
-
-This repository does not perform actual web scraping, make live API calls, or contain credentials. The data in data/ is synthetic and exists solely to demonstrate the architecture and facilitate reproducible local execution.
+---
+*All code is deliberately structured to separate concerns (ingestion ⇢ preprocessing ⇢ feature engineering ⇢ modeling ⇢ output), making it straightforward to replace any layer without affecting the others.*
